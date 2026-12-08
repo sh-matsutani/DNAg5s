@@ -1,0 +1,27 @@
+MPICC     = mpicxx
+MPICCFLAG = -O2 -DPPERF -DNOHASH -DMPICH_IGNORE_CXX_SEEK -Wno-deprecated \
+            -Wno-non-template-friend -static
+
+#CC        = g++34
+CC        = g++
+CCFLAG    = -O2 -Wno-deprecated -Wno-non-template-friend -static
+SHELL	= /bin/bash
+
+
+
+
+AR = ar cr
+
+.c.o:
+	$(CC) -c $(CCFLAG) $(INC) $<
+
+.cpp.o:
+	$(CC) -c $(CCFLAG) $(INC) $<
+
+.SUFFIXES:.c .po
+.c.po:
+	$(MPICC) -c $(MPICCFLAG) $(INC) $< -o $@
+
+.SUFFIXES:.cpp .po
+.cpp.po:
+	$(MPICC) -c $(MPICCFLAG) $(INC) $< -o $@

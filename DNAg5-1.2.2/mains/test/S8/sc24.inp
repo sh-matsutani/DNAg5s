@@ -1,0 +1,70 @@
+// sc24, L = 150
+class Epsparams : public jparams {
+    double   dphi_nghd     = 1.0e-14;
+    double   zero          = 1.0e-8;
+    double   dphi_restrt   = 1.0e-14;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 1.0e-04;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 5;
+    double   k[1]  = 2.2579010017883872;
+    double   k[2]  = 2.2555007563428675;
+    double   k[3]  = 1.9326424848024915;
+    double   k[4]  = 1.9323994930529431;
+    double   k[5]  = 1.0000041900589565;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    double   pm[4] = -1.0;
+    double   pm[5] = -1.0;
+    int      ibst[1] = 1;
+    int      ibed[1] = 2;
+    int      ibst[2] = 3;
+    int      ibed[2] = 4;
+    int      ibst[3] = 5;
+    int      ibed[3] = 6;
+    int      ibst[4] = 7;
+    int      ibed[4] = 8;
+    int      ibst[5] = 9;
+    int      ibed[5] = 10;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 5;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  3;
+    int      ib[4] =  4;
+    int      ib[5] =  5;
+    double   ratio[1] = 0.094764984951810627;
+    double   ratio[2] = 0.90613503528840433;
+    double   ratio[3] = 0.020708362271857114;
+    double   ratio[4] = 0.26167524149931587;
+    double   ratio[5] = 0.061696808227914894;
+    double   dir[1] = -1.0;
+    double   dir[2] = -1.0;
+    double   dir[3] =  1.0;
+    double   dir[4] = -1.0;
+    double   dir[5] =  1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    double   phicor[4] =  0.0;
+    double   phicor[5] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 1500001;
+    int     interval  = 500;
+    int     Dinterval = 150000;
+    int     istart    = 0;
+    int     iend      = 1500001;
+    string  filehead  = sc24;
+    string  header    = OFF;
+    bool     Debug = OFF;
+};

@@ -1,0 +1,21 @@
+
+INC = \
+      -I../../../basictools/definition \
+      -I../../../basictools/basicutils/src \
+      -I../../../basictools/iparams/src \
+      -I../../HypCurve \
+      -I../../ElasCurve \
+      -I../../Progress \
+      -I../../Output \
+      -I../input \
+      -I../init
+
+LIN = \
+      -L../init/ -linit \
+      -L../input/ -linput_params \
+      -L../../Output -loutput \
+      -L../../Progress -lprogress \
+      -L../../ElasCurve -lelascurve \
+      -L../../HypCurve -lhyperEcurve \
+      -L../../../basictools/basicutils/src/ -lbasicutils \
+      -L../../../basictools/iparams/src/ -liparams \

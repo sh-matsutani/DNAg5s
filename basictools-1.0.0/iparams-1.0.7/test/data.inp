@@ -1,0 +1,42 @@
+/* double	tmpd = 1.001;
+int	tmpi = 10;
+int	tmpi1 = 30;
+float	tmpf = 1.002;
+string	tmps = book;
+tmp tmpb
+*/
+data
+//tmpd = 20.11;
+//tmpc
+class meterial2 public input{
+
+        state = bad;
+        double	mat1 = 20.0, 2.2, 3.0;
+};
+
+class material public input{
+	double	mat1 = 10.0, 0.2, 1.0;
+	double	mat2 = 2.0;
+	string	state= good;
+	string	region= 3.0 * x - y > 0;
+        mat123
+        Fmat1 = 2.0;
+};
+
+class geometry public input{
+	double	geom1 = 9.99e-5;
+	int	ngeom = 253;
+};
+
+//class Geom {
+class Geom {
+      bool {
+      }
+class   GEOM {
+class geometry public input{
+	double	geom1 = 20.0; 
+	int	ngeom = 50;
+};
+};
+};
+

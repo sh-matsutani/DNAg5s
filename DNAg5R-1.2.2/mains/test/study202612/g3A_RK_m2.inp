@@ -1,0 +1,56 @@
+// g3A_RK_m2  g=3 A-C1 (g3t3 neighbourhood)  ell = 10.235266009210747  ds = ell/2000  output every 2 steps (1000 rows)
+class Epsparams : public jparams {
+    double   zero          = 1.0e-8;
+    double   s_roundoff    = 1.0e-12;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 0.0051176330046053733;
+    double   ratioSub      = 0.01;
+    double   dsSubMin      = 1.0e-12;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 3;
+    double   k[1]  = 1.5239097936055623;
+    double   k[2]  = 1.4970952823854022;
+    double   k[3]  = 1.0001702381489876;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    int      ibst[1] = 1;
+    int      ibed[1] = 2;
+    int      ibst[2] = 3;
+    int      ibed[2] = 4;
+    int      ibst[3] = 5;
+    int      ibed[3] = 6;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 3;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  3;
+    double   ratio[1] = 0.56888498382318364;
+    double   ratio[2] = 0.94489590157339576;
+    double   ratio[3] = 0.99045084678622741;
+    double   dir[1] =  1.0;
+    double   dir[2] =  1.0;
+    double   dir[3] = -1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 2000;
+    int     interval  = 2;
+    int     Dinterval = 2000;
+    int     istart    = 0;
+    int     iend      = 2000;
+    string  filehead  = g3A_RK_m2
+    string  precision = FINE
+    string  header    = OFF
+    bool     Debug = OFF;
+};

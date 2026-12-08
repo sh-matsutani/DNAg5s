@@ -1,0 +1,71 @@
+// g5N23_EU_m1000000  g=5 #23 C1 (12-neighbourhood record 6397)  ell = 13.799468157769383  ds = ell/1000000000  output every 1000000 steps (1000 rows)
+class Epsparams : public jparams {
+    double   dphi_nghd     = 1.0e-14;
+    double   zero          = 1.0e-8;
+    double   dphi_restrt   = 1.0e-14;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 1.3799468157769383e-08;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 5;
+    double   k[1]  = 2.2635280784655167;
+    double   k[2]  = 2.2567955759476153;
+    double   k[3]  = 1.9403054746752757;
+    double   k[4]  = 1.9394321815868945;
+    double   k[5]  = 1.0000116455431418;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    double   pm[4] = -1.0;
+    double   pm[5] = -1.0;
+    int      ibst[1] = 1;
+    int      ibed[1] = 2;
+    int      ibst[2] = 3;
+    int      ibed[2] = 4;
+    int      ibst[3] = 5;
+    int      ibed[3] = 6;
+    int      ibst[4] = 7;
+    int      ibed[4] = 8;
+    int      ibst[5] = 9;
+    int      ibed[5] = 10;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 5;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  3;
+    int      ib[4] =  4;
+    int      ib[5] =  5;
+    double   ratio[1] = 0.0029231791299715463;
+    double   ratio[2] = 0.99979232188161959;
+    double   ratio[3] = 0.99939868771192952;
+    double   ratio[4] = 0.9976538713729477;
+    double   ratio[5] = 0.71274714212364831;
+    double   dir[1] =  1.0;
+    double   dir[2] = -1.0;
+    double   dir[3] =  1.0;
+    double   dir[4] = -1.0;
+    double   dir[5] =  1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    double   phicor[4] =  0.0;
+    double   phicor[5] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 1000000000;
+    int     interval  = 1000000;
+    int     Dinterval = 1000000000;
+    int     istart    = 0;
+    int     iend      = 1000000000;
+    string  filehead  = g5N23_EU_m1000000
+    string  precision = FINE
+    string  header    = OFF
+    bool     Debug = OFF;
+};

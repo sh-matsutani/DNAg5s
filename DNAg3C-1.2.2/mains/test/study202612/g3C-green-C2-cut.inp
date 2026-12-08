@@ -1,0 +1,62 @@
+// g3C-green-C2-cut  g=3C closed curve (cut): s = 0 is the start s0 of the closed part; ell = 7.0882806795592321
+// detours lengthen some steps, so Nterminal is set where s first reaches ell (last output s - ell < ds*interval)
+class Epsparams : public jparams {
+    double   zero          = 1.0e-8;
+    double   s_roundoff    = 1.0e-12;
+    double   Imphi_zero    = 1.0e-10;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 9.9999727431954519e-05;
+    double   ratioSub      = 0.01;
+    double   dsSubMin      = 1.0e-12;
+    double   gapDetour     = 0.02;
+    double   ratioDetour   = 4.0;
+    double   dsDetourMax   = 0.05;
+    double   dsHeightMin   = 0.01;
+    int      nSubDetour    = 2000;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 3;
+    double   k[1]  = 1.1721364022857206;
+    double   k[2]  = 1.150405157259653;
+    double   k[3]  = 0.92670602665215329;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    int      ibst[1] = 6;
+    int      ibed[1] = 7;
+    int      ibst[2] = 8;
+    int      ibed[2] = 1;
+    int      ibst[3] = 2;
+    int      ibed[3] = 3;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 3;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  2;
+    double   ratio[1] = 0.62468593602518807;
+    double   ratio[2] = 0.96241865280227357;
+    double   ratio[3] = 0.040411275578674168;
+    double   dir[1] = -1.0;
+    double   dir[2] =  1.0;
+    double   dir[3] = -1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 70520;
+    int     interval  = 10;
+    int     Dinterval = 7052;
+    int     istart    = 0;
+    int     iend      = 70520;
+    string  filehead  = g3C-green-C2-cut;
+    string  header    = OFF
+    bool     Debug = OFF;
+};

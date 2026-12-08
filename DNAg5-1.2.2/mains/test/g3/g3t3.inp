@@ -1,0 +1,54 @@
+// g3t3, L = 60
+class Epsparams : public jparams {
+    double   dphi_nghd     = 1.0e-14;
+    double   zero          = 1.0e-8;
+    double   dphi_restrt   = 1.0e-14;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 1.0e-04;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 3;
+    double   k[1]  = 1.52;
+    double   k[2]  = 1.5;
+    double   k[3]  = 1.0001;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    int      ibst[1] = 1;
+    int      ibed[1] = 2;
+    int      ibst[2] = 3;
+    int      ibed[2] = 4;
+    int      ibst[3] = 5;
+    int      ibed[3] = 6;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 3;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  3;
+    double   ratio[1] = 0.75000000000000011;
+    double   ratio[2] = 0.74999999999999989;
+    double   ratio[3] = 0.75000000000000011;
+    double   dir[1] =  1.0;
+    double   dir[2] =  1.0;
+    double   dir[3] = -1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 600001;
+    int     interval  = 500;
+    int     Dinterval = 60000;
+    int     istart    = 0;
+    int     iend      = 600001;
+    string  filehead  = g3t3;
+    string  header    = OFF;
+    bool     Debug = OFF;
+};

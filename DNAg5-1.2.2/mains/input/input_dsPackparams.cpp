@@ -1,0 +1,56 @@
+#include <iostream>
+#include <stdio.h>
+#include <fstream>
+#include <strstream>
+#include <complex>
+#include <vector>
+#include <stack>
+#include <list>
+#include <string>
+
+
+using namespace std;
+
+#include "definition.h"
+#include "basicutils.h"
+#include "iparams.h"
+#include "input_def.h"
+using namespace  input;
+#include "input_dsPackparams.h"
+using namespace  inputdata;
+
+#define ipin iparams::pin
+#define iPin iparams::Pin
+
+void dsPackparams::set(const bool& debug){
+    COUT << "On dsPackparams ::" << endl;
+    set("dsPackparams", debug);
+}
+
+//-------------------------------------------------------------------
+// If the class dsPackparams or an item is not in the input file,
+// the default value is used.
+//-------------------------------------------------------------------
+void dsPackparams::set(const string& scopename, const bool& debug){
+    COUT << "On dsPackparams ::" << scopename << endl;
+    bool found = iparams::scope(scopename);
+    if (!found) {
+        cerr << scopename << " cannot be found; the defaults are used. " 
+             << endl;
+    }
+    if (!found || (!ipin("ds ", ds_, debug) && !ipin("ds=", ds_, debug))) 
+                                   ds_ = 1.0e-5;
+}
+
+void dsPackparams::print() const {
+    COUT << "ds = " << ds_ << endl;
+}
+
+dsPackparams::dsPackparams(const dsPackparams& Ps) : jparams(Ps) {
+    ds_ = Ps.ds_;
+}
+
+void dsPackparams::operator=(const dsPackparams& Ps) {
+    this->jparams::operator=(Ps);
+    ds_ = Ps.ds_;
+}

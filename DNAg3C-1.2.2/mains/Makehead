@@ -1,0 +1,9 @@
+
+INC = -I../../../basictools/definition \
+      -I../../../basictools/basicutils/src \
+      -I../../../basictools/iparams/src \
+      -I../../HypCurve \
+      -I../../ElasCurve \
+      -I../../Output \
+      -I../../Progress \
+      -I../../mains/input 

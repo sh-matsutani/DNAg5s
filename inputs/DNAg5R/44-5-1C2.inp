@@ -1,0 +1,71 @@
+// 44-5-1C2  (C1C2: 44-5)  ell = 29.42539736698518
+class Epsparams : public jparams {
+    double   zero          = 1.0e-8;
+    double   s_roundoff    = 1.0e-12;
+    bool     Debug = OFF;
+};
+class dsPackparams : public jparams {
+    double   ds            = 9.9999991051897953e-05;
+    double   ratioSub      = 0.01;
+    double   dsSubMin      = 1.0e-12;
+    bool     Debug = OFF;
+};
+class Hparams : public jparams {
+    int      genus = 5;
+    double   k[1]  = 1.865472474464527;
+    double   k[2]  = 1.865212328613933;
+    double   k[3]  = 1.620853228403881;
+    double   k[4]  = 1.6171002064134019;
+    double   k[5]  = 1.0009155704287469;
+    double   pm[1] = -1.0;
+    double   pm[2] = -1.0;
+    double   pm[3] = -1.0;
+    double   pm[4] = -1.0;
+    double   pm[5] = -1.0;
+    int      ibst[1] = 1;
+    int      ibed[1] = 2;
+    int      ibst[2] = 3;
+    int      ibed[2] = 4;
+    int      ibst[3] = 5;
+    int      ibed[3] = 6;
+    int      ibst[4] = 7;
+    int      ibed[4] = 8;
+    int      ibst[5] = 9;
+    int      ibed[5] = 10;
+    double   type  = 2;
+    bool     Debug = OFF;
+};
+class InitCond : public jparams {
+    int      genus = 5;
+    int      ib[1] =  1;
+    int      ib[2] =  2;
+    int      ib[3] =  3;
+    int      ib[4] =  4;
+    int      ib[5] =  5;
+    double   ratio[1] = 0.12606315660693662;
+    double   ratio[2] = 0.99943222475987126;
+    double   ratio[3] = 0.39747042506295915;
+    double   ratio[4] = 0.064540886393179842;
+    double   ratio[5] = 5.0513509401713102e-05;
+    double   dir[1] = -1.0;
+    double   dir[2] = -1.0;
+    double   dir[3] = -1.0;
+    double   dir[4] =  1.0;
+    double   dir[5] = -1.0;
+    double   phicor[1] =  0.0;
+    double   phicor[2] =  0.0;
+    double   phicor[3] =  0.0;
+    double   phicor[4] =  0.0;
+    double   phicor[5] =  0.0;
+    bool     Debug = OFF;
+};
+class Output : public jparams {
+    int     Nterminal = 294255;
+    int     interval  = 10;
+    int     Dinterval = 29425;
+    int     istart    = 0;
+    int     iend      = 294255;
+    string  filehead  = 44-5-1C2;
+    string  header    = ON;
+    bool     Debug = OFF;
+};
