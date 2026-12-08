@@ -6,9 +6,13 @@ modified KdV (FGMKdV) equation of genus g = 3 and 5, in
 
 > S. Matsutani,
 > *A numerical evaluation of real hyperelliptic solutions of the focusing
-> gauged modified KdV equation* (in preparation).
+> gauged modified KdV equation*, arXiv:2612.09416 (2026),
+> <https://arxiv.org/abs/2612.09416>.
 
-<!-- arXiv number, GitHub URL (and Zenodo DOI): to be written at the release -->
+Version 1.2.2, the version used in the paper, is archived at Zenodo:
+<https://doi.org/10.5281/zenodo.24966257>
+
+GitHub: <https://github.com/sh-matsutani/DNAg5s>
 
 The points `phi_j` (j = 1, ..., g) on the hyperelliptic curve obey the CWBD
 equation in the arc length `s`; the tangential angle `psi` and the curve
